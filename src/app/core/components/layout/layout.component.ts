@@ -40,7 +40,7 @@ import { User } from '../../models/auth.models';
                 <circle cx="12" cy="12" r="2"></circle>
               </svg>
             </span>
-            <span class="logo-text">GestorMetas</span>
+            <span class="logo-text">Tareas</span>
           </div>
 
           <!-- Navegación -->

@@ -117,7 +117,7 @@ describe('LayoutComponent', () => {
     const fixture = TestBed.createComponent(LayoutComponent);
     fixture.detectChanges();
     const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.textContent).toContain('GestorMetas');
+    expect(compiled.textContent).toContain('Tareas');
   });
 
   it('should render Mis Metas nav link', () => {
