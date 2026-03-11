@@ -1,0 +1,22 @@
+[build]
+# Comando para construir la aplicación Angular
+command = "npm run build"
+# Directorio de salida como se define en angular.json
+publish = "dist/frontend/browser"
+
+[[redirects]]
+from = "/*"
+to = "/index.html"
+status = 200
+
+[context.production.environment]
+# URL del backend en producción
+API_BASE_URL = "https://gestor-metas-backend.netlify.app"
+
+[context.branch-deploy.environment]
+# URL del backend para deploy preview
+API_BASE_URL = "https://gestor-metas-backend.netlify.app"
+
+[context.deploy-preview.environment]
+# URL del backend para deploy preview
+API_BASE_URL = "https://gestor-metas-backend.netlify.app"
