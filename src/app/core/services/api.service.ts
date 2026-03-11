@@ -25,7 +25,7 @@ export class ApiService {
   }
 
   post<T>(endpoint: string, data: unknown): Observable<T> {
-    return this.http.post<T>(`https://euphonious-mochi-d05204.netlify.app/api/${endpoint}`, data, { headers: this.getHeaders() });
+    return this.http.post<T>(`${this.apiUrl}/${endpoint}`, data, { headers: this.getHeaders() });
   }
 
   /**

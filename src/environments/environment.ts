@@ -1,4 +1,4 @@
 export const environment = {
   production: true,
-  apiUrl: 'https://personal-backend-devsenior.netlify.app/api',
+  apiUrl: 'https://euphonious-mochi-d05204.netlify.app/api',
 };
